@@ -1,0 +1,13 @@
+[
+  {
+    "Id": "eb0ab256-3135-4ab5-8143-e564ed4717aa",
+    "Name": "Sina",
+    "Email": "sina@example.com",
+    "Phone": "\u002B09123456467",
+    "Address": "Tehran- sharak",
+    "Tags": [
+      "friend"
+    ],
+    "CreatedAt": "2025-09-08T12:02:28.8960935+03:30"
+  }
+]

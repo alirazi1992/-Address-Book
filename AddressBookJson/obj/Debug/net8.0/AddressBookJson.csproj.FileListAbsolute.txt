@@ -1,0 +1,14 @@
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\bin\Debug\net8.0\AddressBookJson.exe
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\bin\Debug\net8.0\AddressBookJson.deps.json
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\bin\Debug\net8.0\AddressBookJson.runtimeconfig.json
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\bin\Debug\net8.0\AddressBookJson.dll
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\bin\Debug\net8.0\AddressBookJson.pdb
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.AssemblyInfoInputs.cache
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.AssemblyInfo.cs
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.csproj.CoreCompileInputs.cache
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.dll
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\refint\AddressBookJson.dll
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.pdb
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\AddressBookJson.genruntimeconfig.cache
+C:\Users\a.razi\source\repos\AddressBookJson\AddressBookJson\obj\Debug\net8.0\ref\AddressBookJson.dll
